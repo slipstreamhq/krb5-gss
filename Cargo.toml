@@ -1,0 +1,21 @@
+[package]
+name = "krb5-gss"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/slipstreamhq/krb5-gss"
+rust-version = "1.92"
+description = "Pure-Rust, runtime-agnostic Kerberos 5 & RFC 4121/4752 GSSAPI/SASL client (zero C FFI, zero unsafe, zero async runtime lock-in)."
+readme = "README.md"
+keywords = ["kerberos", "krb5", "gssapi", "sasl", "authentication"]
+categories = ["authentication", "network-programming", "asynchronous"]
+
+[dependencies]
+kerbcore = "0.3"
+getrandom = "0.3"
+subtle = "2"
+thiserror = "2"
+zeroize = "1"
+
+[dev-dependencies]
+futures-lite = "2"
