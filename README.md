@@ -1,4 +1,4 @@
-# `krb5-gss`
+# `kerberos-gss`
 
 > [!WARNING]
 > **NB: Beta software — use with caution.** This crate is in beta and under active development; public APIs and interfaces may change without further notice prior to `1.0`.
@@ -27,9 +27,9 @@ Implement [`KdcTransport`] for your socket runtime (TCP RFC 4120 4-byte big-endi
 ```rust
 use std::io;
 use std::time::Duration;
-use krb5_gss::{GssapiConfig, GssapiInitiator, KdcTransport};
+use kerberos_gss::{GssapiConfig, GssapiInitiator, KdcTransport};
 
-async fn authenticate<T: KdcTransport>(transport: &T) -> krb5_gss::Result<()> {
+async fn authenticate<T: KdcTransport>(transport: &T) -> kerberos_gss::Result<()> {
     let config = GssapiConfig::keytab("alice@EXAMPLE.COM", "/etc/security/alice.keytab")
         .with_krb5_conf("/etc/krb5.conf");
 
